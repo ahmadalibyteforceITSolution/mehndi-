@@ -17,7 +17,7 @@ export const WEDDING_DATA = {
   customMusicUrl: '/wedding-music.mp3?v=3',
   contacts: [
     { name: 'Arshad Ali', phones: ['03014370342'] },
-    { name: 'Ahsan Javaid', phones: ['03036663223', '03224136390'] },
+    { name: 'Ahsan Javaid', phones: ['03036663223'] },
     { name: 'Mohsin Bhutta', phones: ['03201010167'] },
     { name: 'M. AbuBakar', phones: ['03206235743'] },
   ],
